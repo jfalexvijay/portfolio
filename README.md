@@ -1,3 +1,4 @@
-# J Alex Antony Vijay — Portfolio
+# J Alex Antony Vijay — Portfolio Website
 
-A responsive static portfolio website designed for GitHub Pages.
+A responsive, light-theme portfolio website for Senior iOS Developer and Lead iOS Developer opportunities.
+
